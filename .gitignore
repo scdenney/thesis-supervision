@@ -35,3 +35,6 @@ sources/
 
 # AI-for-research material extracted from this site (staging for scdenney/ai-for-research)
 ai-for-research-export/
+
+# Session handoff notes (private)
+HANDOFF.md
